@@ -53,7 +53,7 @@ jobs:
           token: ${{ secrets.GH_PAT }}
           card: stats
           path: image/github_stats.svg
-          options: username=ZXJC-niusile&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=${{ env.STATS_BG_COLOR }}&title_color=${{ env.STATS_TITLE_COLOR }}&text_color=${{ env.STATS_TEXT_COLOR }}&icon_color=${{ env.STATS_ICON_COLOR }}&ring_color=${{ env.STATS_RING_COLOR }}
+          options: username=ZXJC-niusile&show_icons=true&hide_title=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=${{ env.STATS_BG_COLOR }}&title_color=${{ env.STATS_TITLE_COLOR }}&text_color=${{ env.STATS_TEXT_COLOR }}&icon_color=${{ env.STATS_ICON_COLOR }}&ring_color=${{ env.STATS_RING_COLOR }}
 
       # 3. 生成活跃度折线图
       - name: Generate Activity Graph
