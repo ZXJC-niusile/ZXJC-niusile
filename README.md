@@ -24,7 +24,7 @@ Hi! I am a developer exploring the world of AI from scratch, currently on a jour
 
 <div align="center">
   <a href="https://zxjc-niusile.github.io/">
-    <img src="https://img.shields.io/badge/Blog-zxjc--niusile.github.io-58a6ff?style=flat-square&logo=hexo&logoColor=white" alt="Blog" />
+    <img src="https://img.shields.io/badge/Blog-zxjc--niusile.github.io-58a6ff?style=flat-square&logo=astro&logoColor=white" alt="Blog" />
   </a>
   &nbsp;
   <a href="mailto:2632590648@qq.com">
