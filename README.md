@@ -23,9 +23,15 @@
 Hi! I am a developer exploring the world of AI from scratch, currently on a journey to master Deep Learning, LLMs, and Multi-modal AI. My motto is 'Destroyed them!' 🫒
 
 <div align="center">
-  🌐 <strong>Blog:</strong> <a href="https://zxjc-niusile.github.io/">zxjc-niusile.github.io</a> |
-  📧 <strong>Email:</strong> <a href="mailto:2632590648@qq.com">2632590648@qq.com</a> |
-  <img src="https://komarev.com/ghpvc/?username=ZXJC-niusile&color=bf91f3&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" align="middle" />
+  <a href="https://zxjc-niusile.github.io/">
+    <img src="https://img.shields.io/badge/Blog-zxjc--niusile.github.io-58a6ff?style=flat-square&logo=hexo&logoColor=white" alt="Blog" />
+  </a>
+  &nbsp;
+  <a href="mailto:2632590648@qq.com">
+    <img src="https://img.shields.io/badge/Email-2632590648%40qq.com-88bfb8?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=ZXJC-niusile&color=bf91f3&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
 </div>
 
 <br>
