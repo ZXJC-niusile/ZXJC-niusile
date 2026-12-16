@@ -2,8 +2,9 @@ name: Update Profile
 
 on:
   schedule:
-    # 每天 UTC 16:17（北京时间 00:17）自动运行，避开整点高峰期延迟
+    # 每天 UTC 16:17（北京时间 00:17）与 UTC 04:17（北京时间 12:17）各运行一次，降低延迟影响
     - cron: "17 16 * * *"
+    - cron: "17 4 * * *"
   workflow_dispatch: # 允许手动触发
 
 concurrency:
