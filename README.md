@@ -13,14 +13,14 @@
 </div>
   
 <div align="center">
-  <strong>Multimodal AI &amp; Agent Systems | AI Researcher &amp; Open-Source Builder</strong>
+  <strong>Multimodal LLMs &amp; Agent Systems</strong>
   &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;
   🎓 <strong>BISTU</strong> Undergraduate
   &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;
   📍 <strong>Beijing, China</strong>
 </div>
 
-Hi! I am an AI researcher and open-source builder focusing on Multimodal LLMs, Agent Memory, Multi-Agent Systems, and open-source AI tooling. My motto is 'Destroyed them!' 🫒
+Hi! I work on Multimodal LLMs, Agent Memory, and Multi-Agent Systems, and love turning ideas into open-source AI tools. My motto is 'Destroyed them!' 🫒
 
 <div align="center">
   <a href="https://zxjc-niusile.github.io/">
