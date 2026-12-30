@@ -13,14 +13,14 @@
 </div>
   
 <div align="center">
-  <strong>Deep Learning Novice | LLM & Multi-modal Enthusiast</strong>
+  <strong>Multimodal AI &amp; Agent Systems | AI Researcher &amp; Open-Source Builder</strong>
   &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;
   🎓 <strong>BISTU</strong> Undergraduate
   &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;
   📍 <strong>Beijing, China</strong>
 </div>
 
-Hi! I am a developer exploring the world of AI from scratch, currently on a journey to master Deep Learning, LLMs, and Multi-modal AI. My motto is 'Destroyed them!' 🫒
+Hi! I am an AI researcher and open-source builder focusing on Multimodal LLMs, Agent Memory, Multi-Agent Systems, and open-source AI tooling. My motto is 'Destroyed them!' 🫒
 
 <div align="center">
   <a href="https://zxjc-niusile.github.io/">
@@ -43,14 +43,14 @@ Hi! I am a developer exploring the world of AI from scratch, currently on a jour
       <ul>
         <li>🛠️ <strong><a href="https://github.com/datawhalechina/start-mllm">start-mllm</a></strong> — Zero-to-hero Multimodal LLM tutorial &amp; CI pipeline (Lead)</li>
         <li>🛠️ <strong><a href="https://github.com/ZXJC-niusile/OfferGet">OfferGet</a></strong> — Evidence-grounded resume evaluation &amp; CLI system</li>
-        <li>🛠️ <strong><a href="https://github.com/ZXJC-niusile/OmniDub">OmniDub</a></strong> — Automated video translation and voice-cloning dubbing pipeline</li>
+        <li>🛠️ <strong><a href="https://github.com/ZXJC-niusile/DobStudio">DobStudio</a></strong> — Offline transcription, subtitle editing &amp; AI voice-cloning dubbing workstation (formerly OmniDub)</li>
         <li>🌟 <strong><a href="https://github.com/stepfun-ai/Step-Code">Step-Code</a></strong> — StepFun's terminal coding agent runtime &amp; shell fixes (Co-author)</li>
         <li>✨ <strong><a href="https://github.com/BUPT-GAMMA/GammaGL">GammaGL</a></strong> — First graph diffusion model (DeFoG) in BUPT GNN library (Contributor)</li>
-        <li>✨ <strong><a href="https://github.com/TsinghuaC3I/MARTI">MARTI</a></strong> — Ray + vLLM async inference &amp; single-agent training in Tsinghua C3I framework (Contributor)</li>
+        <li>✨ <strong><a href="https://github.com/TsinghuaC3I/MARTI">MARTI</a></strong> — Deprecated OpenRLHF import &amp; script path compatibility fix in Tsinghua C3I framework (Contributor)</li>
         <li>✨ <strong><a href="https://github.com/datawhalechina/easy-langent">easy-langent</a></strong> — LCEL expression refactoring &amp; LLM Agent tutorials (6 PRs)</li>
         <li>✨ <strong><a href="https://github.com/tensorlayer/TensorLayerX">TensorLayerX</a></strong> — Deep learning framework with PyTorch 2.6+ compatibility fix (Contributor)</li>
       </ul>
-      <p>🌱 <strong>Other Merged Contributions:</strong> <a href="https://github.com/datawhalechina/base-llm">base-llm</a> &nbsp;•&nbsp; <a href="https://github.com/datawhalechina/hello-agents">hello-agents</a> &nbsp;•&nbsp; <a href="https://github.com/datawhalechina/hello-hexo-blog">hello-hexo-blog</a></p>
+      <p>🌱 <strong>Other Merged Contributions:</strong> <a href="https://github.com/datawhalechina/base-llm">base-llm</a> &nbsp;•&nbsp; <a href="https://github.com/datawhalechina/hello-agents">hello-agents</a></p>
     </td>
     <td width="50%" valign="top" align="center">
       <div align="center">
