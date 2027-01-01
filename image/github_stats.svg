@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">&#26494;鹤&#29483;&#38498;'s GitHub Stats, Rank: B+</title>
-        <desc id="descId">Total Stars Earned: 51, Total Commits  : 1281, Total PRs: 355, Total Issues: 7, Contributed to (last year): 16</desc>
+        <desc id="descId">Total Stars Earned: 51, Total Commits  : 1287, Total PRs: 356, Total Issues: 7, Contributed to (last year): 16</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 103.17943477299916;
+        stroke-dashoffset: 103.10159028915616;
       }
     }
   
@@ -178,7 +178,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >355</text>
+      >356</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
