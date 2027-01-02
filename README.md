@@ -36,41 +36,22 @@ Hi! I work on Multimodal LLMs, Agent Memory, and Multi-Agent Systems, and love t
 
 <br>
 
-<table>
-  <tr>
-    <td width="50%" valign="top" style="padding-left: 20px;">
-      <h3>🛠️ Projects &amp; 🌟 Open Source Contributions</h3>
-      <ul>
-        <li>🛠️ <strong><a href="https://github.com/datawhalechina/start-mllm">start-mllm</a></strong> — Zero-to-hero Multimodal LLM tutorial &amp; CI pipeline (Lead)</li>
-        <li>🛠️ <strong><a href="https://github.com/ZXJC-niusile/OfferGet">OfferGet</a></strong> — Evidence-grounded resume evaluation &amp; CLI system</li>
-        <li>🛠️ <strong><a href="https://github.com/ZXJC-niusile/DobStudio">DobStudio</a></strong> — Offline transcription, subtitle editing &amp; AI voice-cloning dubbing workstation (formerly OmniDub)</li>
-        <li>🌟 <strong><a href="https://github.com/stepfun-ai/Step-Code">Step-Code</a></strong> — StepFun's terminal coding agent runtime &amp; shell fixes (Co-author)</li>
-        <li>✨ <strong><a href="https://github.com/BUPT-GAMMA/GammaGL">GammaGL</a></strong> — First graph diffusion model (DeFoG) in BUPT GNN library (Contributor)</li>
-        <li>✨ <strong><a href="https://github.com/TsinghuaC3I/MARTI">MARTI</a></strong> — Deprecated OpenRLHF import &amp; script path compatibility fix in Tsinghua C3I framework (Contributor)</li>
-        <li>✨ <strong><a href="https://github.com/datawhalechina/easy-langent">easy-langent</a></strong> — LCEL expression refactoring &amp; LLM Agent tutorials (6 PRs)</li>
-        <li>✨ <strong><a href="https://github.com/tensorlayer/TensorLayerX">TensorLayerX</a></strong> — Deep learning framework with PyTorch 2.6+ compatibility fix (Contributor)</li>
-      </ul>
-      <p>🌱 <strong>Other Merged Contributions:</strong> <a href="https://github.com/datawhalechina/base-llm">base-llm</a> &nbsp;•&nbsp; <a href="https://github.com/datawhalechina/hello-agents">hello-agents</a></p>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <div align="center">
-        <a href="https://github.com/ZXJC-niusile">
-          <img src="https://streak-stats.demolab.com/?user=ZXJC-niusile&theme=tokyonight&hide_border=true" width="95%" alt="Streak" />
-        </a>
-      </div>
-      <br>
-      <div align="center">
-        <img src="./image/github_stats.svg" width="95%" alt="Local GitHub Stats" />
-      </div>
-      <br>
-      <div align="center">
-        <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-          <img alt="ZXJC's Activity Graph" src="./image/activity_graph.svg" width="95%" />
-        </a>
-      </div>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/ZXJC-niusile"><img align="right" width="49%" hspace="12" src="https://streak-stats.demolab.com/?user=ZXJC-niusile&theme=tokyonight&hide_border=true" alt="Streak" /></a><img align="right" width="51%" height="14" src="./image/spacer.svg" alt="" /><img align="right" width="49%" hspace="12" src="./image/github_stats.svg" alt="Local GitHub Stats" /><img align="right" width="51%" height="14" src="./image/spacer.svg" alt="" /><a href="https://github.com/ashutosh00710/github-readme-activity-graph"><img align="right" width="49%" hspace="12" alt="ZXJC's Activity Graph" src="./image/activity_graph.svg" /></a>
+
+### 🛠️ Projects & 🌟 Open Source Contributions
+
+- 🛠️ **[start-mllm](https://github.com/datawhalechina/start-mllm)** — Zero-to-hero Multimodal LLM tutorial & CI pipeline (Lead)
+- 🛠️ **[OfferGet](https://github.com/ZXJC-niusile/OfferGet)** — Evidence-grounded resume evaluation & CLI system
+- 🛠️ **[DobStudio](https://github.com/ZXJC-niusile/DobStudio)** — Offline transcription, subtitle editing & AI voice-cloning dubbing workstation (formerly OmniDub)
+- 🌟 **[Step-Code](https://github.com/stepfun-ai/Step-Code)** — StepFun's terminal coding agent runtime & shell fixes (Co-author)
+- ✨ **[GammaGL](https://github.com/BUPT-GAMMA/GammaGL)** — First graph diffusion model (DeFoG) in BUPT GNN library (Contributor)
+- ✨ **[MARTI](https://github.com/TsinghuaC3I/MARTI)** — Deprecated OpenRLHF import & script path compatibility fix in Tsinghua C3I framework (Contributor)
+- ✨ **[easy-langent](https://github.com/datawhalechina/easy-langent)** — LCEL expression refactoring & LLM Agent tutorials (6 PRs)
+- ✨ **[TensorLayerX](https://github.com/tensorlayer/TensorLayerX)** — Deep learning framework with PyTorch 2.6+ compatibility fix (Contributor)
+
+🌱 **Other Merged Contributions:** [base-llm](https://github.com/datawhalechina/base-llm) &nbsp;•&nbsp; [hello-agents](https://github.com/datawhalechina/hello-agents)
+
+<br clear="both" />
 
 <br>
 
